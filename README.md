@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0179-largest-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0208-implement-trie-prefix-tree) |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 | [0392-is-subsequence](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0392-is-subsequence) |
 | [0516-longest-palindromic-subsequence](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0647-palindromic-substrings) |
@@ -482,16 +483,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1392-longest-happy-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
 |  |
@@ -704,9 +708,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1392-longest-happy-prefix) |
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1392-longest-happy-prefix) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
