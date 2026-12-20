@@ -23,6 +23,6 @@ public:
             }
         }
         int count=lps.back();
-        return string(s.rbegin(), s.rend()).substr(0, s.length() - count) + s;
+        return rev.substr(0, s.length() - count) + s;
     }
 };
