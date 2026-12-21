@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2563-count-the-number-of-fair-pairs) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3731-find-missing-elements](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3731-find-missing-elements) |
 ## Backtracking
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0697-degree-of-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0930-binary-subarrays-with-sum) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3731-find-missing-elements](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3731-find-missing-elements) |
 ## Design
