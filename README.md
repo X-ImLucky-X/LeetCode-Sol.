@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1872-stone-game-viii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1872-stone-game-viii) |
 | [1901-find-a-peak-element-ii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1901-find-a-peak-element-ii) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2029-stone-game-ix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1510-stone-game-iv](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1872-stone-game-viii) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Depth-First Search
 |  |
 | ------- |
