@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0079-word-search) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0130-surrounded-regions](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
@@ -695,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0104-maximum-depth-of-binary-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
 ## Binary Search Tree
@@ -706,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0104-maximum-depth-of-binary-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
 ## Floyd's Cycle Finding Algorithm
