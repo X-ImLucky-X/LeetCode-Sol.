@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0090-subsets-ii) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0120-triangle](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0128-longest-consecutive-sequence) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0073-set-matrix-zeroes) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0128-longest-consecutive-sequence) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0190-reverse-bits](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0191-number-of-1-bits) |
@@ -699,6 +702,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0104-maximum-depth-of-binary-tree) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
@@ -712,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0104-maximum-depth-of-binary-tree) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
