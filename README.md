@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0785-is-graph-bipartite) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1020-number-of-enclaves) |
 | [3310-remove-methods-from-project](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3310-remove-methods-from-project) |
 ## Matrix
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0697-degree-of-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0930-binary-subarrays-with-sum) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0532-k-diff-pairs-in-an-array) |
 | [0658-find-k-closest-elements](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0912-sort-an-array) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/2563-count-the-number-of-fair-pairs) |
 | [3731-find-missing-elements](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3731-find-missing-elements) |
 ## Memoization
@@ -410,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0785-is-graph-bipartite) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/1020-number-of-enclaves) |
 | [3310-remove-methods-from-project](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/3310-remove-methods-from-project) |
@@ -699,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -711,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
