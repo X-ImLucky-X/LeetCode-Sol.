@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0008-string-to-integer-atoi) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0041-first-missing-positive) |
@@ -685,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0003-longest-substring-without-repeating-characters) |
 | [0658-find-k-closest-elements](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0713-subarray-product-less-than-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0930-binary-subarrays-with-sum) |
