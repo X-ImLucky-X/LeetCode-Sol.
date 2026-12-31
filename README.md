@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0210-course-schedule-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0417-pacific-atlantic-water-flow) |
+| [0543-diameter-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0695-max-area-of-island) |
@@ -713,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0543-diameter-of-binary-tree) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Search Tree
@@ -728,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0543-diameter-of-binary-tree) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Floyd's Cycle Finding Algorithm
@@ -737,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## DP on Trees
 |  |
 | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0543-diameter-of-binary-tree) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/X-ImLucky-X/LeetCode-Sol./tree/master/0979-distribute-coins-in-binary-tree) |
 ## Longest Common Subsequence
 |  |
