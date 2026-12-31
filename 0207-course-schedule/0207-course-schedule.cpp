@@ -1,43 +1,32 @@
 class Solution {
-    // Map each course to its prerequisites
-    unordered_map<int, vector<int>> preMap;
-    // Store all courses along the current DFS path
-    unordered_set<int> visiting;
-
 public:
-    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        for (int i = 0; i < numCourses; i++) {
-            preMap[i] = {};
-        }
-        for (const auto& prereq : prerequisites) {
-            preMap[prereq[0]].push_back(prereq[1]);
+    bool canFinish(int n, vector<vector<int>>& pre) {
+        vector<int> vis(n,0),path(n,0);
+        vector<vector<int>> adj(n);
+        for(auto i:pre){
+            int u=i[0];
+            int v=i[1];
+            adj[v].push_back(u);
         }
 
-        for (int c = 0; c < numCourses; c++) {
-            if (!dfs(c)) {
-                return false;
+        for(int i=0;i<n;i++){
+            if(!vis[i]){
+                if(dfs(i,adj,vis,path)){
+                    return false;
+                }
             }
         }
         return true;
     }
-
-    bool dfs(int crs) {
-        if (visiting.count(crs)) {
-            // Cycle detected
-            return false;
+    bool dfs(int u,vector<vector<int>>& adj,vector<int>& vis,vector<int>& path){
+        vis[u]=1;
+        path[u]=1;
+        for(auto i:adj[u]){
+            if(!vis[i]){
+                if(dfs(i,adj,vis,path))return 1;
+            }else if(path[i])return 1;
         }
-        if (preMap[crs].empty()) {
-            return true;
-        }
-
-        visiting.insert(crs);
-        for (int pre : preMap[crs]) {
-            if (!dfs(pre)) {
-                return false;
-            }
-        }
-        visiting.erase(crs);
-        preMap[crs].clear();
-        return true;
+        path[u]=0;
+        return 0;
     }
 };
